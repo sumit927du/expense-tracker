@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OTP Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>OTP Login</h2>
+
+    <!-- Email Input -->
+    <input type="email" id="email" placeholder="Enter Email" required>
+
+    <!-- Send OTP -->
+    <button onclick="sendOTP()">Send OTP</button>
+
+    <!-- OTP Section -->
+    <div id="otpSection" style="display:none;">
+        <input type="number" id="otpInput" placeholder="Enter OTP">
+        <button onclick="verifyOTP()">Verify OTP</button>
+    </div>
+
+    <p id="msg"></p>
+</div>
+
+<script src="otp.js"></script>
+</body>
+</html>
